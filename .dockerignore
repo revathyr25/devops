@@ -1,0 +1,9 @@
+target/
+.idea/
+.mvn/
+*.iml
+*.log
+HELP.md
+.git/
+.gitignore
+Jenkinsfile
